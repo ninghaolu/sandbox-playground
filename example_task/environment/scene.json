@@ -1,0 +1,10 @@
+{
+    "scene": "pick-tray",
+    "gripper": {
+    "clearance_mm": 2,
+    "max_force_n": 25
+  },
+  "physics": {
+    "step_hz": 240
+  }
+}
